@@ -130,7 +130,19 @@ const proj = (key, i = 0) => {
       </article>`;
 };
 
-const head = (title, desc) => `<!doctype html>
+const carousel = (id, className, cards) => `<div data-carousel aria-labelledby="${id}-title">
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button type="button" data-carousel-prev aria-label="Tarjeta anterior" aria-controls="${id}-cards">${icon("arrow")}</button>
+        <span class="carousel-count" data-carousel-count aria-hidden="true"></span>
+        <button type="button" data-carousel-next aria-label="Tarjeta siguiente" aria-controls="${id}-cards">${icon("arrow")}</button>
+        <span class="carousel-status" data-carousel-status role="status" aria-atomic="true"></span>
+      </div>
+      <div class="${className}" id="${id}-cards" data-carousel-cards>
+        ${cards}
+      </div>
+    </div>`;
+
+const head = (title, desc, assets = "") => `<!doctype html>
 <html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
@@ -146,7 +158,7 @@ const head = (title, desc) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,800&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v=3">
-<link rel="stylesheet" href="assets/v2.css?v=3">
+<link rel="stylesheet" href="assets/v2.css?v=3">${assets}
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -227,7 +239,9 @@ const footer = () => `
 </html>`;
 
 // ---------- Inicio: IA, agentes y software a medida ----------
-const index = () => `${head("Natem · Agentes de IA y software a medida para tu negocio", "Natem diseña agentes de IA, automatizaciones y software a medida. Primero entendemos cómo trabaja tu negocio; después automatizamos lo que te quita tiempo.")}
+const index = () => `${head("Natem · Agentes de IA y software a medida para tu negocio", "Natem diseña agentes de IA, automatizaciones y software a medida. Primero entendemos cómo trabaja tu negocio; después automatizamos lo que te quita tiempo.", `
+<link rel="stylesheet" href="assets/home.css">
+<script type="module" src="assets/carousel.js"></script>`)}
 ${nav("index.html")}
 <main>
 <section class="hero">
@@ -313,7 +327,7 @@ ${processSection()}
     <div class="natalia dark on-dark rv">
       <span class="orb violet" aria-hidden="true"></span>
       <div class="copy">
-        <span class="eyebrow" style="color:#b9b2c0">Natalia · agente de voz con IA</span>
+        <span class="eyebrow">Natalia · agente de voz con IA</span>
         <h2>Que tu negocio no vuelva a <em>perder</em> una llamada.</h2>
         <p class="lead">Natalia contesta, entiende el pedido y <b>lo registra en el flujo que acordamos</b> con tu negocio. Si hace falta, pasa la llamada a una persona.</p>
         <div class="flow">
@@ -336,23 +350,19 @@ ${processSection()}
 </section>
 <section id="servicios">
   <div class="wrap">
-    <div class="head rv"><span class="eyebrow">También construimos</span><h2>Software, web y <em>experiencias</em> a la medida de tu operación.</h2></div>
-    <div class="areas">
-      <a class="area card rv" href="software.html">${img("crm", PROJECTS.crm.alt)}<div><h3>Software a medida</h3><p>CRMs, paneles, plataformas y herramientas internas hechas alrededor de tu proceso.</p>${moreSpan("Ver software")}</div></a>
-      <a class="area card rv" style="--d:.08s" href="web-3d.html">${img("colombini", PROJECTS.colombini.alt)}<div><h3>Web y experiencias 3D</h3><p>Sitios, landing pages, portales 3D y tours virtuales que se abren en el navegador.</p>${moreSpan("Ver web y 3D")}</div></a>
-      <a class="area card rv" style="--d:.16s" href="realidad-aumentada.html">${img("foto-ar-sofa", "Un sofá visto en realidad aumentada desde un móvil", "pos-center")}<div><h3>Realidad aumentada</h3><p>Productos en tu espacio, menús en 3D y etiquetas que cobran vida, sin instalar una aplicación.</p>${moreSpan("Ver realidad aumentada")}</div></a>
-    </div>
+    <div class="head rv"><span class="eyebrow">También construimos</span><h2 id="servicios-title" tabindex="-1">Software, web y <em>experiencias</em> a la medida de tu operación.</h2></div>
+    ${carousel("servicios", "areas", `<a class="area card rv" href="software.html">${img("crm", PROJECTS.crm.alt)}<div><h3>Software a medida</h3><p>CRMs, paneles, plataformas y herramientas internas hechas alrededor de tu proceso.</p>${moreSpan("Ver software")}</div></a>
+        <a class="area card rv" style="--d:.08s" href="web-3d.html">${img("colombini", PROJECTS.colombini.alt)}<div><h3>Web y experiencias 3D</h3><p>Sitios, landing pages, portales 3D y tours virtuales que se abren en el navegador.</p>${moreSpan("Ver web y 3D")}</div></a>
+        <a class="area card rv" style="--d:.16s" href="realidad-aumentada.html">${img("foto-ar-sofa", "Un sofá visto en realidad aumentada desde un móvil", "pos-center")}<div><h3>Realidad aumentada</h3><p>Productos en tu espacio, menús en 3D y etiquetas que cobran vida, sin instalar una aplicación.</p>${moreSpan("Ver realidad aumentada")}</div></a>`)}
   </div>
 </section>
 <section id="proyectos">
   <div class="wrap">
     <div class="head split rv">
-      <div class="head" style="margin:0"><h2>Cosas que <em>ya</em> construimos.</h2></div>
+      <div class="head" style="margin:0"><h2 id="proyectos-title" tabindex="-1">Cosas que <em>ya</em> construimos.</h2></div>
       <p class="lead">De la voz a la realidad aumentada. Cada proyecto dice en qué estado está: producto, proyecto de cliente, demo o prototipo.</p>
     </div>
-    <div class="projects">
-      ${["natalia", "suma", "febal", "interiors", "crm", "colombini"].map(proj).join("\n      ")}
-    </div>
+    ${carousel("proyectos", "projects", ["natalia", "suma", "febal", "interiors", "crm", "colombini"].map(proj).join("\n        "))}
     <p class="many rv"><em>…y muchos más.</em></p>
   </div>
 </section>

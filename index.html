@@ -15,6 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,800&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css?v=3">
 <link rel="stylesheet" href="assets/v2.css?v=3">
+<link rel="stylesheet" href="assets/home.css">
+<script type="module" src="assets/carousel.js"></script>
 </head>
 <body>
 <div class="backdrop" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -145,7 +147,7 @@
     <div class="natalia dark on-dark rv">
       <span class="orb violet" aria-hidden="true"></span>
       <div class="copy">
-        <span class="eyebrow" style="color:#b9b2c0">Natalia · agente de voz con IA</span>
+        <span class="eyebrow">Natalia · agente de voz con IA</span>
         <h2>Que tu negocio no vuelva a <em>perder</em> una llamada.</h2>
         <p class="lead">Natalia contesta, entiende el pedido y <b>lo registra en el flujo que acordamos</b> con tu negocio. Si hace falta, pasa la llamada a una persona.</p>
         <div class="flow">
@@ -175,22 +177,37 @@
 </section>
 <section id="servicios">
   <div class="wrap">
-    <div class="head rv"><span class="eyebrow">También construimos</span><h2>Software, web y <em>experiencias</em> a la medida de tu operación.</h2></div>
-    <div class="areas">
-      <a class="area card rv" href="software.html"><div class="shot "><img src="img/crm.webp" alt="Panel de un CRM agéntico con datos de demostración" loading="lazy" decoding="async"></div><div><h3>Software a medida</h3><p>CRMs, paneles, plataformas y herramientas internas hechas alrededor de tu proceso.</p><span class="more">Ver software<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
-      <a class="area card rv" style="--d:.08s" href="web-3d.html"><div class="shot "><img src="img/colombini.webp" alt="Portal 3D de entrada con accesos por marca" loading="lazy" decoding="async"></div><div><h3>Web y experiencias 3D</h3><p>Sitios, landing pages, portales 3D y tours virtuales que se abren en el navegador.</p><span class="more">Ver web y 3D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
-      <a class="area card rv" style="--d:.16s" href="realidad-aumentada.html"><div class="shot pos-center"><img src="img/foto-ar-sofa.webp" alt="Un sofá visto en realidad aumentada desde un móvil" loading="lazy" decoding="async"></div><div><h3>Realidad aumentada</h3><p>Productos en tu espacio, menús en 3D y etiquetas que cobran vida, sin instalar una aplicación.</p><span class="more">Ver realidad aumentada<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <div class="head rv"><span class="eyebrow">También construimos</span><h2 id="servicios-title" tabindex="-1">Software, web y <em>experiencias</em> a la medida de tu operación.</h2></div>
+    <div data-carousel aria-labelledby="servicios-title">
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button type="button" data-carousel-prev aria-label="Tarjeta anterior" aria-controls="servicios-cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <span class="carousel-count" data-carousel-count aria-hidden="true"></span>
+        <button type="button" data-carousel-next aria-label="Tarjeta siguiente" aria-controls="servicios-cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <span class="carousel-status" data-carousel-status role="status" aria-atomic="true"></span>
+      </div>
+      <div class="areas" id="servicios-cards" data-carousel-cards>
+        <a class="area card rv" href="software.html"><div class="shot "><img src="img/crm.webp" alt="Panel de un CRM agéntico con datos de demostración" loading="lazy" decoding="async"></div><div><h3>Software a medida</h3><p>CRMs, paneles, plataformas y herramientas internas hechas alrededor de tu proceso.</p><span class="more">Ver software<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+        <a class="area card rv" style="--d:.08s" href="web-3d.html"><div class="shot "><img src="img/colombini.webp" alt="Portal 3D de entrada con accesos por marca" loading="lazy" decoding="async"></div><div><h3>Web y experiencias 3D</h3><p>Sitios, landing pages, portales 3D y tours virtuales que se abren en el navegador.</p><span class="more">Ver web y 3D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+        <a class="area card rv" style="--d:.16s" href="realidad-aumentada.html"><div class="shot pos-center"><img src="img/foto-ar-sofa.webp" alt="Un sofá visto en realidad aumentada desde un móvil" loading="lazy" decoding="async"></div><div><h3>Realidad aumentada</h3><p>Productos en tu espacio, menús en 3D y etiquetas que cobran vida, sin instalar una aplicación.</p><span class="more">Ver realidad aumentada<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      </div>
     </div>
   </div>
 </section>
 <section id="proyectos">
   <div class="wrap">
     <div class="head split rv">
-      <div class="head" style="margin:0"><h2>Cosas que <em>ya</em> construimos.</h2></div>
+      <div class="head" style="margin:0"><h2 id="proyectos-title" tabindex="-1">Cosas que <em>ya</em> construimos.</h2></div>
       <p class="lead">De la voz a la realidad aumentada. Cada proyecto dice en qué estado está: producto, proyecto de cliente, demo o prototipo.</p>
     </div>
-    <div class="projects">
-      <article class="proj card rv" style="--d:0s">
+    <div data-carousel aria-labelledby="proyectos-title">
+      <div class="carousel-controls" data-carousel-controls hidden>
+        <button type="button" data-carousel-prev aria-label="Tarjeta anterior" aria-controls="proyectos-cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <span class="carousel-count" data-carousel-count aria-hidden="true"></span>
+        <button type="button" data-carousel-next aria-label="Tarjeta siguiente" aria-controls="proyectos-cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <span class="carousel-status" data-carousel-status role="status" aria-atomic="true"></span>
+      </div>
+      <div class="projects" id="proyectos-cards" data-carousel-cards>
+        <article class="proj card rv" style="--d:0s">
         <div class="shot "><img src="img/natalia-llamada.webp" alt="Demo de una llamada atendida por Natalia" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>Natalia</h3><span class="pill">Servicio con demo</span></div>
@@ -198,7 +215,7 @@
           <a class="more" href="https://natem-ai.com/natalia/" target="_blank" rel="noopener">Ver en línea<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="proj card rv" style="--d:0.08s">
+        <article class="proj card rv" style="--d:0.08s">
         <div class="shot pos-center"><img src="img/suma-landing.webp" alt="Sitio de SumaReseñas" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>SumaReseñas</h3><span class="pill">Producto propio</span></div>
@@ -206,7 +223,7 @@
           <a class="more" href="https://sumaresenas.com/" target="_blank" rel="noopener">Ver en línea<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="proj card rv" style="--d:0.16s">
+        <article class="proj card rv" style="--d:0.16s">
         <div class="shot "><img src="img/febal.webp" alt="Asistente con IA dentro de un tour virtual de mobiliario" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>Asistente en tour virtual</h3><span class="pill">Demo</span></div>
@@ -214,7 +231,7 @@
           <a class="more" href="https://deploy-febal-casa.vercel.app" target="_blank" rel="noopener">Ver en línea<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="proj card rv" style="--d:0s">
+        <article class="proj card rv" style="--d:0s">
         <div class="shot "><img src="img/interiors.webp" alt="Sitio web de Interiors3D" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>Interiors3D</h3><span class="pill">Sitio en línea</span></div>
@@ -222,7 +239,7 @@
           <a class="more" href="https://www.interiors3d.com" target="_blank" rel="noopener">Ver en línea<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="proj card rv" style="--d:0.08s">
+        <article class="proj card rv" style="--d:0.08s">
         <div class="shot "><img src="img/crm.webp" alt="Panel de un CRM agéntico con datos de demostración" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>CRM agéntico</h3><span class="pill">Concepto · datos demo</span></div>
@@ -230,7 +247,7 @@
           
         </div>
       </article>
-      <article class="proj card rv" style="--d:0.16s">
+        <article class="proj card rv" style="--d:0.16s">
         <div class="shot "><img src="img/colombini.webp" alt="Portal 3D de entrada con accesos por marca" loading="lazy" decoding="async"></div>
         <div class="meta">
           <div class="top"><h3>Portal 3D corporativo</h3><span class="pill">Proyecto de cliente</span></div>
@@ -238,6 +255,7 @@
           
         </div>
       </article>
+      </div>
     </div>
     <p class="many rv"><em>…y muchos más.</em></p>
   </div>

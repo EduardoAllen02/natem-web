@@ -1,0 +1,112 @@
+.natalia .eyebrow { color: #b9b2c0; }
+.natalia .eyebrow::before { flex: none; }
+.natalia :focus-visible { outline-color: var(--lime); }
+.nat-side > a { min-width: 0; }
+[data-carousel] [hidden] { display: none; }
+
+@media (max-width: 1020px) {
+  .natalia { background: linear-gradient(145deg, #211a28, var(--dark) 65%); }
+  .natalia .orb {
+    background: radial-gradient(circle at 40% 38%, #543962, #3f2c4c 50%, transparent 74%);
+    box-shadow: none;
+    opacity: 1;
+  }
+  .natalia .eyebrow, .natalia .lead, .flow div { color: #ede4f0; }
+}
+
+@media (max-width: 680px) {
+  .hero .grid { gap: 18px; }
+  .hero .copy { gap: 14px; }
+  .hero h1 { font-size: clamp(2rem, 8.55vw, 2.5rem); }
+  .hero .chips .pill { font-size: 0.75rem; padding: 5px 10px; }
+  .hero .stage { display: grid; min-height: 0; padding: 14px; gap: 12px; }
+  .hero .float { position: relative; inset: auto; animation: none; }
+  .hero .call { width: min(100%, 19rem); padding: 12px; gap: 7px; }
+  .hero .bubble { padding: 6px 10px; max-width: 100%; }
+  .hero .done { justify-self: end; margin-top: 24px; padding: 8px 12px 8px 8px; }
+  .hero .steps-mini {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 18px;
+  }
+  .hero .steps-mini b { color: var(--violet); }
+  .hero .steps-mini span:last-child b { color: var(--ink); }
+
+  .natalia { gap: 16px; padding: 20px 18px; border-radius: 26px; }
+  .natalia .copy { gap: 14px; }
+  .natalia .orb { width: 300px; height: 300px; right: -90px; top: -125px; }
+  .natalia h2 { font-size: clamp(1.875rem, 7vw, 2.15rem); line-height: 1.05; }
+  .natalia .eyebrow { font-size: 0.78rem; }
+  .natalia .lead { font-size: 1rem; line-height: 1.5; }
+  .natalia .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 2px 0; }
+  .natalia .flow div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.86rem;
+  }
+  .natalia .flow .ico { width: 30px; height: 30px; }
+  .natalia .flow .ico svg { width: 16px; height: 16px; }
+  .natalia .nat-side { gap: 10px; }
+  .natalia .rec-wave i { min-width: 0; }
+  .natalia .rec-top time { color: #ede4f0; }
+
+  :is(.hero, .natalia) .cta-row { gap: 8px; }
+  :is(.hero, .natalia) .cta-row .btn {
+    flex: 1 1 auto;
+    justify-content: space-between;
+    height: auto;
+    min-height: 44px;
+    gap: 8px;
+    padding: 5px 7px 5px 14px;
+    font-size: 0.875rem;
+  }
+  :is(.hero, .natalia) .cta-row .btn.ghost { justify-content: center; padding-inline: 14px; }
+  :is(.hero, .natalia) .cta-row .btn i { width: 32px; height: 32px; }
+
+  :is(#natalia, #servicios, #proyectos, #por-que, #contacto) { padding-block: 24px; scroll-margin-top: 72px; }
+  #servicios .head, #proyectos .head.split, #por-que .head { margin-bottom: 12px; }
+  #proyectos .head.split { gap: 10px; }
+  #proyectos .many { margin-top: 16px; font-size: 1.75rem; }
+
+  .carousel-controls { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .carousel-controls button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(102, 58, 128, 0.28);
+    border-radius: 50%;
+    background: #fff;
+    color: var(--violet);
+    touch-action: manipulation;
+  }
+  .carousel-controls button:active { background: var(--violet); color: #fff; }
+  .carousel-controls svg { width: 19px; height: 19px; pointer-events: none; }
+  .carousel-controls [data-carousel-prev] svg { transform: rotate(180deg); }
+  .carousel-count { min-width: 3ch; text-align: center; color: var(--ink-2); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+  .carousel-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  [data-carousel-cards] { touch-action: pan-y pinch-zoom; }
+  [data-carousel-cards] > .rv { opacity: 1; transform: none; }
+  [data-carousel-cards] .shot { aspect-ratio: 16 / 9; }
+  [data-carousel-cards] .top { flex-wrap: wrap; gap: 5px 10px; }
+  [data-carousel-cards] .meta .more { min-height: 44px; }
+
+  #por-que .why { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #por-que .why div { border-radius: 18px; padding: 12px 10px; gap: 7px; }
+  #por-que .why .ico { width: 32px; height: 32px; }
+  #por-que .why h3 { font-size: 1.05rem; }
+  #por-que .why p { font-size: 0.875rem; line-height: 1.4; }
+  #por-que { padding-bottom: 16px; }
+  #contacto { padding-top: 16px; }
+}
