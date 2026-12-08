@@ -1,6 +1,6 @@
 // Llamadas grabadas: voz pregenerada de Natalia. Cada vez que se pulsa suena una muestra distinta, al azar.
 const CLIPS = [
-  ["Pizzería Don Lupe", "Hola, gracias por llamar a Pizzería Don Lupe. ¿Su pedido es para entrega a domicilio o pasa a recogerlo?"],
+  ["Lobos Pizza", "¡Bienvenido a Lobos Pizza! ¿Qué desea ordenar hoy?"],
   ["Telnova · atención a clientes", "Gracias por comunicarse a Telnova, centro de atención a clientes. Dígame, ¿en qué le puedo ayudar el día de hoy?"],
   ["Clínica Dental Sonríe", "Buenas tardes, Clínica Dental Sonríe. ¿Desea agendar una cita o tiene alguna duda sobre su tratamiento?"],
   ["Taquería El Güero", "¿Qué tal? Taquería El Güero. ¿Qué le preparamos hoy? Por cierto, el pastor está en promoción."],
@@ -45,7 +45,7 @@ if (recs.length) {
     active = r;
     r.name.textContent = CLIPS[i][0];
     r.text.textContent = `«${CLIPS[i][1]}»`;
-    audio.src = `audio/natalia-0${i + 1}.mp3`;
+    audio.src = `audio/natalia-0${i + 1}.mp3${i === 0 ? "?v=lobos-production" : ""}`;
     try {
       if (!ctx) {
         ctx = new (window.AudioContext || window.webkitAudioContext)();

@@ -234,7 +234,7 @@ const footer = () => `
 </footer>
 <script type="module" src="assets/site.js?v=3"></script>
 <script type="module" src="assets/orb.js"></script>
-<script type="module" src="assets/rec.js?v=3"></script>
+<script type="module" src="assets/rec.js?v=4"></script>
 </body>
 </html>`;
 
@@ -261,7 +261,7 @@ ${nav("index.html")}
       <canvas aria-hidden="true"></canvas><span class="fallback" aria-hidden="true"></span>
       <div class="float call glass" aria-label="Ejemplo ilustrativo de una llamada atendida por Natalia">
         <header><span class="ico lime">${icon("phone")}</span>Natalia contesta la llamada</header>
-        <p class="bubble"><small>Natalia</small>Buenas tardes, ¿en qué le ayudo?</p>
+        <p class="bubble"><small>Natalia</small>¡Bienvenido a Lobos Pizza! ¿Qué desea ordenar hoy?</p>
         <p class="bubble me">Quiero un pedido para recoger.</p>
       </div>
       <div class="float done"><span class="ico lime">${icon("check")}</span>Pedido registrado en tu sistema</div>
