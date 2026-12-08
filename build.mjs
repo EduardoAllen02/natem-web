@@ -160,7 +160,6 @@ const nav = (current) => `
       <nav aria-label="Principal">
         ${PAGES.map((p) => `<a href="${p.file}"${p.file === current ? ' aria-current="page"' : ""}>${p.nav}</a>`).join("\n        ")}
         <a href="${NATALIA_URL}" target="_blank" rel="noopener">Natalia ↗</a>
-        <a href="/natalia/demo/?lang=en&amp;voice=es">Demo en vivo ↗</a>
       </nav>
       ${btn("Hablemos", "#contacto")}
       <button class="burger" aria-label="Abrir menú" aria-expanded="false">${icon("menu")}</button>
